@@ -44,6 +44,10 @@
 ```
 ---
 
+
+---
+
+
 ## 📌 Quick Access Dashboard
 
 | Item | Direct Link (Open in Browser) | Description |
@@ -63,6 +67,26 @@
 - **Module 3 (Booking & Waiting):** FIFO Queue (`TicketQueue`), LIFO Stack (`BookingHistoryStack`) & `BookingController`
 - **Module 4 (Indexing):** Self-Balancing AVL Tree (`TrainAVLIndex`)
 
+---
+
+## 2. Time Complexity (n = number of items)
+
+| # | Operation | Structure | Complexity | Explanation |
+|---|---|---|---|---|
+| 1 | Search train by number | AVL | O(log n) | Height is at most ~1.44 log2(n). |
+| 2 | Insert train | AVL | O(log n) | Descend O(log n); at most 2 rotations, each O(1). |
+| 3 | Lookup ticket | Hash Table | O(1) average, O(n) worst | Worst case: all keys in one chain. |
+| 4 | Enqueue / dequeue | Queue | O(1) | Front and rear pointers. |
+| 5 | Push / pop / peek | Stack | O(1) | Only the top node is touched. |
+| 6 | Find passenger by ID | Singly LL | O(n) | Linear scan. |
+| 7 | Insert into sorted schedule | Doubly LL | O(n) | Find position by scanning. |
+| 8 | Binary search by time | Sorted array | O(log n) | Building the array first costs O(n). |
+| 9 | Fewest-stops route | BFS | O(V + E) | Each vertex/edge visited once. |
+| 10 | Promote waiting ticket of a train | Queue | O(n) | Scan for first ticket of that train.|
+| 11 |  Circular traversal of k stops | Circular LL | O(k) | Wraps around without special cases.|
+
+
+---
 ## ⚙️ How to Compile & Run
 ```bash
 g++ -std=c++17 -Wall -Wextra -Iinclude src/*.cpp -o railway_app
