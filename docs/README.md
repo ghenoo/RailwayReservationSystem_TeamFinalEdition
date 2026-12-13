@@ -1,8 +1,11 @@
 # 🚆 Railway Reservation System (Data Structures Project)
 
 > **A complete C++ console-based Railway Reservation System built using manual data structures without STL containers.**
+
 ## Project Structure
 
+```text
+.
 ├── include/
 │   ├── common.h                  # Shared structs (Passenger, Train, Ticket, BookingLog, HistoryNode) & enums
 │   ├── InputUtils.h              # Safe console input validation helpers
@@ -38,7 +41,7 @@
 ├── build.ps1                     # Build script
 ├── test.ps1                      # Module test runner script
 └── README.md
-
+```
 ---
 
 ## 📌 Quick Access Dashboard
