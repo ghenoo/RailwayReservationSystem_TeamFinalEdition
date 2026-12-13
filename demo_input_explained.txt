@@ -1,0 +1,94 @@
+5              <- Main 5: statistics on EMPTY data (empty structures are handled)
+10             <- invalid main option
+6              <- Main 6: load the sample data
+1              <- Main 1: Passengers menu
+4              <- 4 = display all
+5              <- 5 = history
+101            <-   passenger 101
+3              <- 3 = search
+105            <-   passenger 105
+1              <- 1 = register
+Test User      <-   name
+0111           <-   phone
+2              <- 2 = remove
+121            <-   passenger 121 (new, no tickets): removed
+2              <- 2 = remove
+101            <-   passenger 101 has tickets: refused
+0              <- 0 = back
+2              <- Main 2: Trains menu
+3              <- 3 = schedule forward
+6              <- 6 = sort
+2              <-   2 = by departure time
+3              <- 3 = schedule forward again
+4              <- 4 = backward
+5              <- 5 = AVL inorder
+7              <- 7 = search (AVL + binary search)
+100            <-   train 100
+8              <- 8 = AVL tree shape
+1              <- 1 = add train
+600            <-   number
+Test Train     <-   name
+Cairo          <-   source
+Aswan          <-   destination
+08:00          <-   time
+2              <-   capacity
+2              <-   number of stops
+Giza           <-   stop 1
+Minya          <-   stop 2
+8              <- 8 = tree shape (an AVL rotation happened)
+2              <- 2 = remove train
+600            <-   600: removed
+2              <- 2 = remove train
+300            <-   300 has tickets: refused
+9              <- 9 = train stops
+100            <-   train 100
+3              <-   3 = circular traverse
+Cairo          <-   start
+7              <-   7 steps (wraps around)
+0              <- 0 = back
+3              <- Main 3: Stations & Routes
+3              <- 3 = display network
+4              <- 4 = BFS route
+Cairo          <-   from
+Alexandria     <-   to
+4              <- 4 = BFS route
+Cairo          <-   from
+Nowhere        <-   to an unknown station
+1              <- 1 = add station
+Aswan          <-   Aswan
+2              <- 2 = add connection
+Cairo          <-   from
+Aswan          <-   to
+900            <-   distance
+4              <- 4 = BFS route
+Cairo          <-   from
+Aswan          <-   to
+0              <- 0 = back
+4              <- Main 4: Bookings
+7              <- 7 = waiting queue
+2              <- 2 = cancel
+1001           <-   ticket 1001: first waiting passenger of train 300 is promoted
+7              <- 7 = waiting queue again
+5              <- 5 = tickets of a passenger
+103            <-   passenger 103
+4              <- 4 = search ticket
+1003           <-   ticket 1003
+1              <- 1 = reserve
+120            <-   passenger 120
+300            <-   train 300 (full): waiting list
+3              <- 3 = undo (removes that waiting ticket)
+3              <- 3 = undo again: last operation is a cancellation, refused
+1              <- 1 = reserve: unknown passenger
+999            <-   passenger
+300            <-   train
+1              <- 1 = reserve: unknown train
+101            <-   passenger
+999            <-   train
+2              <- 2 = cancel: unknown ticket
+9999           <-   ticket
+8              <- 8 = recent operations (stack)
+6              <- 6 = hash table buckets
+0              <- 0 = back
+5              <- Main 5: statistics and complexity
+abc            <- invalid input (letters) is rejected
+0              <- 0 = exit
