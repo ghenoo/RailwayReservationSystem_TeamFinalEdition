@@ -51,8 +51,8 @@
 | 📊 **Presentation** | [Open Presentation (PDF)](Railway_Reservation_System.pdf) | Full 15-slide presentation & architecture |
 | 📄 **Project Report** | [Open Final Report (PDF)](./docs/Project_Report.pdf) | Complete documentation, Big-O & test screenshots |
 | 🎥 **Demo Video** | [Watch 4-Min Live Demo](#demo-video) | End-to-end execution walkthrough |
-| 💻 **Source Code** | [`src/`](./src) & [`include/`](./include) | Modular C++ implementation (4 Modules) |
-| 🧪 **Unit Tests** | [`tests/`](./tests) | Automated verification tests for each module |
+| 💻 **Source Code** | [`src/`](src) & [`include/`](include) | Modular C++ implementation (4 Modules) |
+| 🧪 **Unit Tests** | [`tests/`](tests) | Automated verification tests for each module |
 
 ---
 
